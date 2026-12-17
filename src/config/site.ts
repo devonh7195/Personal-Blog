@@ -31,9 +31,9 @@ export const SITE: SiteConfig = {
   monogram: 'DH',
   siteTitle: 'Devon Hill',
   intro:
-    'Notes on corporate finance, operational clarity, and the craft of analytical leadership. I write about turning noisy numbers into calm decisions, building durable systems across teams, and the habits that compound over a career.',
+    'Notes on finance, technology, and the economics behind everyday stories. After a career spanning accounting, consulting, tech operations, compliance, and financial analysis, I write about where business strategy and incentives meet the real world. Occasional detours into careers, Chicago, and sports business.',
   description:
-    'Essays on corporate finance, operational clarity, and analytical leadership by Devon Hill.',
+    'Notes on finance, technology, and the economics behind everyday stories—plus careers, Chicago, and sports business—by Devon Hill.',
   jobTitle: 'Senior Financial Analyst',
   linkedinUrl: 'https://www.linkedin.com/in/devon-hill-020746a8',
   siteUrl: 'https://personal-blog-rust-delta-22.vercel.app',
