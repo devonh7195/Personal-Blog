@@ -1,0 +1,35 @@
+---
+import { SITE } from '../config/site';
+
+const pathname = Astro.url.pathname;
+const normalizedPath = pathname.replace(/\/+$/, '') || '/';
+const isWriting = normalizedPath === '/writing' || normalizedPath.startsWith('/writing/');
+const hasInlineSubscribe =
+  normalizedPath === '/' || (normalizedPath.startsWith('/writing/') && normalizedPath !== '/writing');
+const subscribeHref = hasInlineSubscribe ? '#subscribe' : '/#subscribe';
+---
+
+<header class="site-header">
+  <div class="container site-header__inner">
+    <a class="site-brand" href="/" aria-label={`${SITE.siteTitle} — Home`}>
+      {SITE.siteTitle}
+    </a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a class="site-nav__link" href="/writing" aria-current={isWriting ? 'page' : undefined}>
+        Writing
+      </a>
+      <a class="site-nav__link" href={subscribeHref}>
+        Subscribe
+      </a>
+      <a
+        class="site-nav__link"
+        href={SITE.linkedinUrl}
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        LinkedIn
+        <span class="site-nav__arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+  </div>
+</header>

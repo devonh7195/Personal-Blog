@@ -1,0 +1,146 @@
+---
+import { render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ReadingProgress from '../../components/ReadingProgress.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
+import { SITE } from '../../config/site';
+import { formatDate, getPublishedPosts, toTopicSlug, type EnrichedPost } from '../../utils/posts';
+
+export async function getStaticPaths() {
+  const posts = await getPublishedPosts();
+
+  return posts.map((post, index) => ({
+    params: { slug: post.slug },
+    props: {
+      post,
+      newerPost: index > 0 ? posts[index - 1] : null,
+      olderPost: index < posts.length - 1 ? posts[index + 1] : null,
+    },
+  }));
+}
+
+interface Props {
+  post: EnrichedPost;
+  newerPost: EnrichedPost | null;
+  olderPost: EnrichedPost | null;
+}
+
+const { post, newerPost, olderPost } = Astro.props;
+const { Content } = await render(post.entry);
+
+const baseUrl = SITE.siteUrl.replace(/\/+$/, '');
+const canonicalPath = `/writing/${post.slug}`;
+const canonicalUrl = `${baseUrl}${canonicalPath}`;
+const resolvedOgImage = (post.ogImage ?? SITE.ogImage).startsWith('http')
+  ? (post.ogImage ?? SITE.ogImage)
+  : `${baseUrl}${post.ogImage ?? SITE.ogImage}`;
+
+const blogPostingJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: post.title,
+  description: post.description,
+  datePublished: post.pubDate.toISOString(),
+  dateModified: (post.updatedDate ?? post.pubDate).toISOString(),
+  url: canonicalUrl,
+  mainEntityOfPage: {
+    '@type': 'WebPage',
+    '@id': canonicalUrl,
+  },
+  image: resolvedOgImage,
+  keywords: post.tags.join(', '),
+  wordCount: post.wordCount,
+  timeRequired: `PT${post.readingMinutes}M`,
+  author: {
+    '@type': 'Person',
+    name: SITE.name,
+    url: `${baseUrl}/`,
+    sameAs: [SITE.linkedinUrl],
+  },
+  publisher: {
+    '@type': 'Person',
+    name: SITE.name,
+    url: `${baseUrl}/`,
+  },
+};
+---
+
+<BaseLayout
+  title={`${post.title} — ${SITE.siteTitle}`}
+  description={post.description}
+  canonicalPath={canonicalPath}
+  type="article"
+  ogImage={post.ogImage ?? SITE.ogImage}
+  publishedTime={post.pubDate}
+  modifiedTime={post.updatedDate ?? post.pubDate}
+  tags={post.tags}
+  jsonLd={blogPostingJsonLd}
+>
+  <ReadingProgress slot="top" />
+
+  <div class="essay-page">
+    <div class="container--reading">
+      <a class="essay-back" href="/writing">
+        <span aria-hidden="true">←</span> All writing
+      </a>
+
+      <article data-essay-article>
+        <header class="essay-header">
+          <div class="essay-header__meta">
+            <time datetime={formatDate(post.pubDate, 'iso')}>
+              {formatDate(post.pubDate, 'full')}
+            </time>
+            <span class="post-meta__sep" aria-hidden="true">·</span>
+            <span>{post.readingTimeLabel}</span>
+            <span class="post-meta__sep" aria-hidden="true">·</span>
+            <div class="essay-header__tags" aria-label="Topics">
+              {
+                post.tags.map((tag) => (
+                  <a class="post-tag" href={`/writing?topic=${toTopicSlug(tag)}`} style="text-decoration: none;">
+                    {tag}
+                  </a>
+                ))
+              }
+            </div>
+          </div>
+
+          <h1 class="essay-header__title">{post.title}</h1>
+          <p class="essay-header__deck">{post.description}</p>
+        </header>
+
+        <div class="prose">
+          <Content />
+        </div>
+      </article>
+
+      <ShareBar url={canonicalUrl} title={post.title} />
+
+      {
+        (olderPost || newerPost) && (
+          <nav class="essay-nav" aria-label="Adjacent essays">
+            {olderPost ? (
+              <a class="essay-nav__link essay-nav__link--older" href={`/writing/${olderPost.slug}`}>
+                <span class="essay-nav__dir">← Older</span>
+                <span class="essay-nav__title">{olderPost.title}</span>
+              </a>
+            ) : (
+              <span class="essay-nav__spacer" aria-hidden="true" />
+            )}
+
+            {newerPost ? (
+              <a class="essay-nav__link essay-nav__link--newer" href={`/writing/${newerPost.slug}`}>
+                <span class="essay-nav__dir">Newer →</span>
+                <span class="essay-nav__title">{newerPost.title}</span>
+              </a>
+            ) : (
+              <span class="essay-nav__spacer" aria-hidden="true" />
+            )}
+          </nav>
+        )
+      }
+
+      <NewsletterBox variant="inline" id="subscribe" />
+    </div>
+  </div>
+</BaseLayout>

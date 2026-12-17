@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Update domain to match siteUrl in src/config/site.ts before deploying
+Sitemap: https://your-domain.com/sitemap-index.xml

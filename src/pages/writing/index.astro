@@ -1,0 +1,61 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import TopicFilter from '../../components/TopicFilter.astro';
+import PostRow from '../../components/PostRow.astro';
+import { SITE } from '../../config/site';
+import { getAllTopics, getPublishedPosts, groupPostsByYear } from '../../utils/posts';
+
+const posts = await getPublishedPosts();
+const topics = getAllTopics(posts);
+const groupedYears = groupPostsByYear(posts);
+---
+
+<BaseLayout
+  title={`Writing — ${SITE.siteTitle}`}
+  description={`Complete chronological archive of essays by ${SITE.name}, organized by year and topic.`}
+  canonicalPath="/writing"
+  type="website"
+>
+  <section class="page-intro" aria-labelledby="archive-heading">
+    <div class="container">
+      <p class="mono-meta page-intro__eyebrow">Archive</p>
+      <h1 id="archive-heading" class="page-intro__title">Writing</h1>
+      <p class="page-intro__subtitle">
+        Every published essay, grouped by year. Filter by topic below or follow along via{' '}
+        <a href="/rss.xml">RSS</a>.
+      </p>
+    </div>
+  </section>
+
+  <section class="writing-section" aria-label="Essays grouped by year">
+    <div class="container" data-filter-root>
+      <TopicFilter topics={topics} totalCount={posts.length} />
+
+      <div class="archive-years">
+        {
+          groupedYears.map(({ year, posts: yearPosts }) => (
+            <section class="year-group" data-year-group aria-labelledby={`year-${year}`}>
+              <div class="year-group__header">
+                <h2 id={`year-${year}`} class="year-group__heading">
+                  {year}
+                </h2>
+                <span class="year-group__count" data-year-count>
+                  {yearPosts.length} {yearPosts.length === 1 ? 'essay' : 'essays'}
+                </span>
+              </div>
+              <ol class="post-list">
+                {yearPosts.map((post) => (
+                  <PostRow post={post} dateStyle="monthDay" />
+                ))}
+              </ol>
+            </section>
+          ))
+        }
+      </div>
+
+      <p class="filter-empty" data-filter-empty hidden>
+        No essays match this topic yet.
+      </p>
+    </div>
+  </section>
+</BaseLayout>

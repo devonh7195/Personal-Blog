@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../config/site';
+---
+
+<BaseLayout
+  title={`Page Not Found — ${SITE.siteTitle}`}
+  description="The page you were looking for could not be found."
+  canonicalPath="/404"
+  noindex={true}
+>
+  <section class="not-found" aria-labelledby="not-found-heading">
+    <div class="container">
+      <p class="not-found__code">404 — NOT FOUND</p>
+      <h1 id="not-found-heading" class="not-found__title">This page isn’t here.</h1>
+      <p class="not-found__copy">
+        The link may be outdated or the essay may have moved. You can head back to the homepage
+        or browse the complete archive.
+      </p>
+      <div class="not-found__actions">
+        <a class="btn-primary" href="/">Return home</a>
+        <a class="btn-outline" href="/writing">Browse writing</a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

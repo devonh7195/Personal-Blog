@@ -1,0 +1,27 @@
+---
+import { formatDate, toTopicSlug, type EnrichedPost } from '../utils/posts';
+
+export interface Props {
+  post: EnrichedPost;
+  dateStyle?: 'short' | 'monthDay';
+}
+
+const { post, dateStyle = 'short' } = Astro.props;
+const tagSlugs = post.tags.map(toTopicSlug).join(',');
+---
+
+<li class="post-item" data-post-item data-tags={tagSlugs}>
+  <a class="post-link" href={`/writing/${post.slug}`}>
+    <div class="post-meta">
+      <time datetime={formatDate(post.pubDate, 'iso')}>
+        {formatDate(post.pubDate, dateStyle)}
+      </time>
+      <span class="post-meta__sep" aria-hidden="true">·</span>
+      <span>{post.readingTimeLabel}</span>
+      <span class="post-meta__sep" aria-hidden="true">·</span>
+      <span class="post-tag">{post.primaryTag}</span>
+    </div>
+    <h2 class="post-title">{post.title}</h2>
+    <p class="post-summary">{post.description}</p>
+  </a>
+</li>

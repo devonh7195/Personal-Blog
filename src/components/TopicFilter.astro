@@ -1,0 +1,119 @@
+---
+export interface TopicItem {
+  name: string;
+  slug: string;
+  count: number;
+}
+
+export interface Props {
+  topics: TopicItem[];
+  totalCount: number;
+  targetSelector?: string;
+}
+
+const { topics, totalCount, targetSelector = '[data-filter-root]' } = Astro.props;
+---
+
+<div class="filter-bar" data-topic-filter data-target={targetSelector}>
+  <div class="filter-pills" role="group" aria-label="Filter essays by topic">
+    <button
+      type="button"
+      class="filter-pill"
+      id="topic-pill-all"
+      data-topic="all"
+      aria-pressed="true"
+    >
+      All
+    </button>
+    {
+      topics.map((topic) => (
+        <button
+          type="button"
+          class="filter-pill"
+          id={`topic-pill-${topic.slug}`}
+          data-topic={topic.slug}
+          aria-pressed="false"
+        >
+          {topic.name}
+        </button>
+      ))
+    }
+  </div>
+  <span class="filter-status" data-filter-status aria-live="polite">
+    {totalCount} {totalCount === 1 ? 'essay' : 'essays'}
+  </span>
+</div>
+
+<script>
+  const filterBars = document.querySelectorAll<HTMLElement>('[data-topic-filter]');
+
+  for (const bar of filterBars) {
+    const targetSelector = bar.dataset.target || '[data-filter-root]';
+    const root = document.querySelector<HTMLElement>(targetSelector);
+    if (!root) continue;
+
+    const buttons = Array.from(bar.querySelectorAll<HTMLButtonElement>('[data-topic]'));
+    const statusEl = bar.querySelector<HTMLElement>('[data-filter-status]');
+    const items = Array.from(root.querySelectorAll<HTMLElement>('[data-post-item]'));
+    const yearGroups = Array.from(root.querySelectorAll<HTMLElement>('[data-year-group]'));
+    const emptyState = root.querySelector<HTMLElement>('[data-filter-empty]');
+
+    const applyFilter = (topicSlug: string, syncUrl = true) => {
+      const normalized = topicSlug || 'all';
+      const validTopic = buttons.some((btn) => btn.dataset.topic === normalized)
+        ? normalized
+        : 'all';
+
+      for (const btn of buttons) {
+        btn.setAttribute('aria-pressed', String(btn.dataset.topic === validTopic));
+      }
+
+      let visibleCount = 0;
+
+      for (const item of items) {
+        const tags = (item.dataset.tags || '').split(',').filter(Boolean);
+        const matches = validTopic === 'all' || tags.includes(validTopic);
+        item.hidden = !matches;
+        if (matches) visibleCount += 1;
+      }
+
+      for (const group of yearGroups) {
+        const visibleInYear = group.querySelectorAll<HTMLElement>('[data-post-item]:not([hidden])').length;
+        group.hidden = visibleInYear === 0;
+        const countEl = group.querySelector<HTMLElement>('[data-year-count]');
+        if (countEl) {
+          countEl.textContent = `${visibleInYear} ${visibleInYear === 1 ? 'essay' : 'essays'}`;
+        }
+      }
+
+      if (emptyState) {
+        emptyState.hidden = visibleCount > 0;
+      }
+
+      if (statusEl) {
+        statusEl.textContent = `${visibleCount} ${visibleCount === 1 ? 'essay' : 'essays'}`;
+      }
+
+      if (syncUrl) {
+        const url = new URL(window.location.href);
+        if (validTopic === 'all') {
+          url.searchParams.delete('topic');
+        } else {
+          url.searchParams.set('topic', validTopic);
+        }
+        window.history.replaceState({}, '', url.toString());
+      }
+    };
+
+    for (const btn of buttons) {
+      btn.addEventListener('click', () => {
+        applyFilter(btn.dataset.topic || 'all', true);
+      });
+    }
+
+    const initialTopic = new URLSearchParams(window.location.search).get('topic');
+    if (initialTopic) {
+      applyFilter(initialTopic, false);
+    }
+  }
+</script>

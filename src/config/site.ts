@@ -1,0 +1,43 @@
+export interface SiteConfig {
+  /** Author display name shown in the header, metadata, and structured data. */
+  name: string;
+  /** Short initials rendered in the monogram favicon and social preview. */
+  monogram: string;
+  /** Primary site title used in page <title> tags and RSS feed. */
+  siteTitle: string;
+  /** Two- to three-sentence editorial intro displayed on the homepage. */
+  intro: string;
+  /** Concise meta description for search engines and social cards. */
+  description: string;
+  /** Optional role/title included in Person JSON-LD structured data. */
+  jobTitle: string;
+  /** Full LinkedIn profile URL. */
+  linkedinUrl: string;
+  /** Canonical live production URL (no trailing slash). */
+  siteUrl: string;
+  /**
+   * Newsletter form submission endpoint (e.g. Formspree, Buttondown, ConvertKit).
+   * Replace with your live form action URL to enable direct submissions.
+   */
+  newsletterEndpoint: string;
+  /** Path to the default 1200x630 Open Graph preview image inside /public. */
+  ogImage: string;
+  /** Open Graph locale identifier. */
+  locale: string;
+}
+
+export const SITE: SiteConfig = {
+  name: 'Devon H.',
+  monogram: 'DH',
+  siteTitle: 'Devon H.',
+  intro:
+    'Notes on corporate finance, operational clarity, and the craft of analytical leadership. I write about turning noisy numbers into calm decisions, building durable systems across teams, and the habits that compound over a career.',
+  description:
+    'Essays on corporate finance, operational clarity, and analytical leadership by Devon H.',
+  jobTitle: 'Senior Financial Analyst',
+  linkedinUrl: 'https://www.linkedin.com/in/your-linkedin-handle/',
+  siteUrl: 'https://your-domain.com',
+  newsletterEndpoint: 'https://formspree.io/f/your-form-id',
+  ogImage: '/og-default.png',
+  locale: 'en_US',
+};

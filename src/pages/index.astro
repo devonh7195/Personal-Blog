@@ -1,0 +1,72 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import TopicFilter from '../components/TopicFilter.astro';
+import PostRow from '../components/PostRow.astro';
+import NewsletterBox from '../components/NewsletterBox.astro';
+import { SITE } from '../config/site';
+import { getAllTopics, getPublishedPosts } from '../utils/posts';
+
+const posts = await getPublishedPosts();
+const topics = getAllTopics(posts);
+const baseUrl = SITE.siteUrl.replace(/\/+$/, '');
+
+const homepageJsonLd = [
+  {
+    '@type': 'WebSite',
+    '@id': `${baseUrl}/#website`,
+    url: `${baseUrl}/`,
+    name: SITE.siteTitle,
+    description: SITE.description,
+    inLanguage: 'en-US',
+    publisher: { '@id': `${baseUrl}/#person` },
+  },
+  {
+    '@type': 'Person',
+    '@id': `${baseUrl}/#person`,
+    name: SITE.name,
+    url: `${baseUrl}/`,
+    jobTitle: SITE.jobTitle,
+    description: SITE.intro,
+    sameAs: [SITE.linkedinUrl],
+  },
+];
+---
+
+<BaseLayout
+  title={`${SITE.siteTitle} — Essays & Notes`}
+  description={SITE.description}
+  canonicalPath="/"
+  type="website"
+  jsonLd={homepageJsonLd}
+>
+  <section class="hero" aria-labelledby="home-heading">
+    <div class="container">
+      <h1 id="home-heading" class="hero__title">{SITE.name}</h1>
+      <p class="hero__intro">{SITE.intro}</p>
+    </div>
+  </section>
+
+  <section class="writing-section" aria-label="Published essays">
+    <div class="container" data-filter-root>
+      <TopicFilter topics={topics} totalCount={posts.length} />
+
+      <ol class="post-list">
+        {posts.map((post) => <PostRow post={post} dateStyle="short" />)}
+      </ol>
+
+      <p class="filter-empty" data-filter-empty hidden>
+        No essays match this topic yet.
+      </p>
+
+      <a class="section-footer-link" href="/writing">
+        Browse full archive by year <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="newsletter-wrap">
+    <div class="container">
+      <NewsletterBox variant="elevated" id="subscribe" />
+    </div>
+  </div>
+</BaseLayout>

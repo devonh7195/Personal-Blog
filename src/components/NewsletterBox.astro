@@ -1,0 +1,114 @@
+---
+import { SITE } from '../config/site';
+
+export interface Props {
+  variant?: 'elevated' | 'inline';
+  id?: string;
+}
+
+const { variant = 'elevated', id = 'subscribe' } = Astro.props;
+const inputId = `${id}-email`;
+const statusId = `${id}-status`;
+const heading =
+  variant === 'elevated' ? 'Read new essays by email' : 'Enjoyed this essay?';
+const copy =
+  variant === 'elevated'
+    ? 'Occasional long-form notes on finance, operations, and thoughtful leadership. No noise, no weekly quota—unsubscribe anytime.'
+    : 'Get future essays delivered straight to your inbox. Infrequent, considered, and easy to unsubscribe.';
+---
+
+<section
+  id={id}
+  class:list={['newsletter-box', `newsletter-box--${variant}`]}
+  aria-labelledby={`${id}-heading`}
+>
+  <p class="newsletter-box__eyebrow">Newsletter</p>
+  <h2 id={`${id}-heading`} class="newsletter-box__title">{heading}</h2>
+  <p class="newsletter-box__copy">{copy}</p>
+
+  <form
+    class="newsletter-form"
+    action={SITE.newsletterEndpoint}
+    method="POST"
+    data-newsletter-form
+    data-endpoint={SITE.newsletterEndpoint}
+    novalidate
+  >
+    <label class="sr-only" for={inputId}>Email address</label>
+    <input
+      id={inputId}
+      class="newsletter-form__input"
+      type="email"
+      name="email"
+      autocomplete="email"
+      placeholder="you@company.com"
+      required
+    />
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true" />
+    <button type="submit" class="newsletter-form__button">Subscribe</button>
+  </form>
+
+  <p id={statusId} class="newsletter-form__status" data-newsletter-status aria-live="polite"></p>
+</section>
+
+<script>
+  const forms = document.querySelectorAll<HTMLFormElement>('[data-newsletter-form]');
+
+  for (const form of forms) {
+    const input = form.querySelector<HTMLInputElement>('input[type="email"]');
+    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+    const status = form.parentElement?.querySelector<HTMLElement>('[data-newsletter-status]');
+
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!input || !button || !status) return;
+
+      const email = input.value.trim();
+      if (!email || !input.checkValidity()) {
+        status.dataset.state = 'error';
+        status.textContent = 'Please enter a valid email address.';
+        input.focus();
+        return;
+      }
+
+      const endpoint = (form.dataset.endpoint || '').trim();
+      const isPlaceholder = !endpoint || endpoint.includes('your-form-id');
+
+      if (isPlaceholder) {
+        status.dataset.state = 'info';
+        status.textContent =
+          'Newsletter endpoint is not configured yet—update newsletterEndpoint in src/config/site.ts to enable live signups.';
+        return;
+      }
+
+      button.disabled = true;
+      const originalLabel = button.textContent || 'Subscribe';
+      button.textContent = 'Subscribing…';
+      status.textContent = '';
+      delete status.dataset.state;
+
+      try {
+        const response = await fetch(endpoint, {
+          method: 'POST',
+          headers: { Accept: 'application/json' },
+          body: new FormData(form),
+        });
+
+        if (response.ok) {
+          form.reset();
+          status.dataset.state = 'success';
+          status.textContent = 'You are subscribed. Thank you for reading.';
+        } else {
+          status.dataset.state = 'error';
+          status.textContent = 'Something went wrong. Please try again in a moment.';
+        }
+      } catch {
+        status.dataset.state = 'error';
+        status.textContent = 'Could not reach the signup service. Please try again later.';
+      } finally {
+        button.disabled = false;
+        button.textContent = originalLabel;
+      }
+    });
+  }
+</script>
