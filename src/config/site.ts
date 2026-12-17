@@ -27,16 +27,16 @@ export interface SiteConfig {
 }
 
 export const SITE: SiteConfig = {
-  name: 'Devon H.',
+  name: 'Devon Hill',
   monogram: 'DH',
-  siteTitle: 'Devon H.',
+  siteTitle: 'Devon Hill',
   intro:
     'Notes on corporate finance, operational clarity, and the craft of analytical leadership. I write about turning noisy numbers into calm decisions, building durable systems across teams, and the habits that compound over a career.',
   description:
-    'Essays on corporate finance, operational clarity, and analytical leadership by Devon H.',
+    'Essays on corporate finance, operational clarity, and analytical leadership by Devon Hill.',
   jobTitle: 'Senior Financial Analyst',
-  linkedinUrl: 'https://www.linkedin.com/in/your-linkedin-handle/',
-  siteUrl: 'https://your-domain.com',
+  linkedinUrl: 'https://www.linkedin.com/in/devon-hill-020746a8',
+  siteUrl: 'https://personal-blog-rust-delta-22.vercel.app',
   newsletterEndpoint: 'https://formspree.io/f/your-form-id',
   ogImage: '/og-default.png',
   locale: 'en_US',
