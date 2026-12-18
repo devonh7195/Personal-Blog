@@ -951,6 +951,13 @@ a.post-tag:hover {
   box-shadow: 0 0 0 3px var(--accent-tint);
 }
 
+.newsletter-form__input:disabled {
+  background-color: var(--bg-subtle);
+  border-color: var(--border);
+  color: var(--ink-muted);
+  cursor: not-allowed;
+}
+
 .newsletter-form__button {
   appearance: none;
   border: 1px solid var(--accent);

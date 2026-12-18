@@ -9,11 +9,17 @@ export interface Props {
 const { variant = 'elevated', id = 'subscribe' } = Astro.props;
 const inputId = `${id}-email`;
 const statusId = `${id}-status`;
+const endpoint = (SITE.newsletterEndpoint || '').trim();
+const isComingSoon = !endpoint || endpoint.includes('your-form-id');
+
 const heading =
   variant === 'elevated' ? 'Read new essays by email' : 'Enjoyed this essay?';
-const copy =
-  variant === 'elevated'
-    ? 'Occasional long-form notes on finance, operations, and thoughtful leadership. No noise, no weekly quota—unsubscribe anytime.'
+const copy = isComingSoon
+  ? variant === 'elevated'
+    ? 'Occasional notes on finance, technology, and the economics behind everyday stories. Email subscriptions are coming soon—in the meantime, follow along via RSS or LinkedIn.'
+    : 'Email subscriptions are coming soon. In the meantime, you can follow new essays via RSS or LinkedIn.'
+  : variant === 'elevated'
+    ? 'Occasional notes on finance, technology, and the economics behind everyday stories. No noise, no weekly quota—unsubscribe anytime.'
     : 'Get future essays delivered straight to your inbox. Infrequent, considered, and easy to unsubscribe.';
 ---
 
@@ -22,33 +28,72 @@ const copy =
   class:list={['newsletter-box', `newsletter-box--${variant}`]}
   aria-labelledby={`${id}-heading`}
 >
-  <p class="newsletter-box__eyebrow">Newsletter</p>
+  <p class="newsletter-box__eyebrow">
+    {isComingSoon ? 'Newsletter · Coming soon' : 'Newsletter'}
+  </p>
   <h2 id={`${id}-heading`} class="newsletter-box__title">{heading}</h2>
   <p class="newsletter-box__copy">{copy}</p>
 
-  <form
-    class="newsletter-form"
-    action={SITE.newsletterEndpoint}
-    method="POST"
-    data-newsletter-form
-    data-endpoint={SITE.newsletterEndpoint}
-    novalidate
-  >
-    <label class="sr-only" for={inputId}>Email address</label>
-    <input
-      id={inputId}
-      class="newsletter-form__input"
-      type="email"
-      name="email"
-      autocomplete="email"
-      placeholder="you@company.com"
-      required
-    />
-    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="sr-only" aria-hidden="true" />
-    <button type="submit" class="newsletter-form__button">Subscribe</button>
-  </form>
+  {
+    isComingSoon ? (
+      <div class="newsletter-form newsletter-form--coming-soon">
+        <label class="sr-only" for={inputId}>Email address (coming soon)</label>
+        <input
+          id={inputId}
+          class="newsletter-form__input"
+          type="email"
+          placeholder="Email signups coming soon"
+          disabled
+          aria-disabled="true"
+        />
+        <button type="button" class="newsletter-form__button" disabled>
+          Coming soon
+        </button>
+      </div>
+    ) : (
+      <>
+        <form
+          class="newsletter-form"
+          action={endpoint}
+          method="POST"
+          data-newsletter-form
+          data-endpoint={endpoint}
+          novalidate
+        >
+          <label class="sr-only" for={inputId}>Email address</label>
+          <input
+            id={inputId}
+            class="newsletter-form__input"
+            type="email"
+            name="email"
+            autocomplete="email"
+            placeholder="you@company.com"
+            required
+          />
+          <input
+            type="text"
+            name="_gotcha"
+            tabindex="-1"
+            autocomplete="off"
+            class="sr-only"
+            aria-hidden="true"
+          />
+          <button type="submit" class="newsletter-form__button">Subscribe</button>
+        </form>
 
-  <p id={statusId} class="newsletter-form__status" data-newsletter-status aria-live="polite"></p>
+        <p id={statusId} class="newsletter-form__status" data-newsletter-status aria-live="polite" />
+      </>
+    )
+  }
+
+  {
+    isComingSoon && (
+      <p class="newsletter-form__note">
+        Follow along now via <a href="/rss.xml">RSS</a> or{' '}
+        <a href={SITE.linkedinUrl} target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+      </p>
+    )
+  }
 </section>
 
 <script>
@@ -72,14 +117,6 @@ const copy =
       }
 
       const endpoint = (form.dataset.endpoint || '').trim();
-      const isPlaceholder = !endpoint || endpoint.includes('your-form-id');
-
-      if (isPlaceholder) {
-        status.dataset.state = 'info';
-        status.textContent = 'Coming soon — email subscriptions will be open shortly.';
-        return;
-      }
-
       button.disabled = true;
       const originalLabel = button.textContent || 'Subscribe';
       button.textContent = 'Subscribing…';
