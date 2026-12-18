@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://personal-blog-rust-delta-22.vercel.app/sitemap-index.xml
+Sitemap: https://devontypes.com/sitemap-index.xml

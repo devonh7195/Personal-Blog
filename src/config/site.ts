@@ -36,7 +36,7 @@ export const SITE: SiteConfig = {
     'Notes on finance, technology, and the economics behind everyday stories—plus careers, Chicago, and sports business—by Devon Hill.',
   jobTitle: 'Senior Financial Analyst',
   linkedinUrl: 'https://www.linkedin.com/in/devon-hill-020746a8',
-  siteUrl: 'https://personal-blog-rust-delta-22.vercel.app',
+  siteUrl: 'https://devontypes.com',
   newsletterEndpoint: 'https://formspree.io/f/your-form-id',
   ogImage: '/og-default.png',
   locale: 'en_US',
