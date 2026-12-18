@@ -146,14 +146,14 @@ function cleanLinkedInCommentary(raw) {
 
   const hasLinkedInQuotingArtifact =
     lines.length > 1 &&
-    lines.some((line) => line.trim() === '""') &&
-    (lines[0].trimEnd().endsWith('"') || lines[lines.length - 1].trimStart().startsWith('"'));
+    (lines.some((line) => line.trim() === '""') ||
+      (lines[0].trimEnd().endsWith('"') && lines[lines.length - 1].trimStart().startsWith('"')));
 
   const cleanedLines = lines.map((rawLine, index) => {
     let line = rawLine;
 
     if (hasLinkedInQuotingArtifact) {
-      if (line.trim() === '""') {
+      if (line.trim() === '""' || line.trim() === '"') {
         return '';
       }
       if (index > 0 && line.startsWith('"')) {
@@ -175,7 +175,7 @@ function cleanLinkedInCommentary(raw) {
 }
 
 /**
- * Extracts readable tags from #Hashtags and removes pure-hashtag trailing lines from body.
+ * Extracts readable tags from #Hashtags and removes pure-hashtag paragraphs from body.
  */
 function extractTagsAndBody(text) {
   const hashtagMatches = text.match(/#[A-Za-z][A-Za-z0-9_]{1,40}/g) ?? [];
@@ -198,14 +198,10 @@ function extractTagsAndBody(text) {
     if (tags.length >= 4) break;
   }
 
-  // Strip trailing lines that consist solely of hashtags (since they move to frontmatter)
-  const paragraphs = text.split(/\n{2,}/);
-  while (
-    paragraphs.length > 1 &&
-    /^(?:#[A-Za-z0-9_]+\s*)+$/.test(paragraphs[paragraphs.length - 1].trim())
-  ) {
-    paragraphs.pop();
-  }
+  // Strip paragraphs that consist solely of hashtags (since they move to frontmatter)
+  const paragraphs = text
+    .split(/\n{2,}/)
+    .filter((para, idx, arr) => arr.length === 1 || !/^(?:#[A-Za-z0-9_]+\s*)+$/.test(para.trim()));
 
   return {
     tags: tags.length > 0 ? tags : ['LinkedIn'],
