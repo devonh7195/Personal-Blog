@@ -12,17 +12,15 @@ const groupedYears = groupPostsByYear(posts);
 
 <BaseLayout
   title={`Notes — ${SITE.siteTitle}`}
-  description={`Complete chronological archive of notes by ${SITE.name}, organized by year and topic.`}
+  description={`Notes on finance, technology, careers, Chicago, and sports business by ${SITE.name}.`}
   canonicalPath="/writing"
   type="website"
 >
-  <section class="page-intro" aria-labelledby="archive-heading">
+  <section class="page-intro" aria-labelledby="notes-heading">
     <div class="container">
-      <p class="mono-meta page-intro__eyebrow">Archive</p>
-      <h1 id="archive-heading" class="page-intro__title">Notes</h1>
+      <h1 id="notes-heading" class="page-intro__title">Notes</h1>
       <p class="page-intro__subtitle">
-        Every published note, grouped by year. Filter by topic below or follow along via{' '}
-        <a href="/rss.xml">RSS</a>.
+        Browse by topic or year, or follow along via <a href="/rss.xml">RSS</a>.
       </p>
     </div>
   </section>
