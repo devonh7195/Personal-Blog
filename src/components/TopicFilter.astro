@@ -15,7 +15,7 @@ const { topics, totalCount, targetSelector = '[data-filter-root]' } = Astro.prop
 ---
 
 <div class="filter-bar" data-topic-filter data-target={targetSelector}>
-  <div class="filter-pills" role="group" aria-label="Filter essays by topic">
+  <div class="filter-pills" role="group" aria-label="Filter notes by topic">
     <button
       type="button"
       class="filter-pill"
@@ -40,7 +40,7 @@ const { topics, totalCount, targetSelector = '[data-filter-root]' } = Astro.prop
     }
   </div>
   <span class="filter-status" data-filter-status aria-live="polite">
-    {totalCount} {totalCount === 1 ? 'essay' : 'essays'}
+    {totalCount} {totalCount === 1 ? 'note' : 'notes'}
   </span>
 </div>
 
@@ -82,7 +82,7 @@ const { topics, totalCount, targetSelector = '[data-filter-root]' } = Astro.prop
         group.hidden = visibleInYear === 0;
         const countEl = group.querySelector<HTMLElement>('[data-year-count]');
         if (countEl) {
-          countEl.textContent = `${visibleInYear} ${visibleInYear === 1 ? 'essay' : 'essays'}`;
+          countEl.textContent = `${visibleInYear} ${visibleInYear === 1 ? 'note' : 'notes'}`;
         }
       }
 
@@ -91,7 +91,7 @@ const { topics, totalCount, targetSelector = '[data-filter-root]' } = Astro.prop
       }
 
       if (statusEl) {
-        statusEl.textContent = `${visibleCount} ${visibleCount === 1 ? 'essay' : 'essays'}`;
+        statusEl.textContent = `${visibleCount} ${visibleCount === 1 ? 'note' : 'notes'}`;
       }
 
       if (syncUrl) {

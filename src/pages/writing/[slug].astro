@@ -82,7 +82,7 @@ const blogPostingJsonLd = {
   <div class="essay-page">
     <div class="container--reading">
       <a class="essay-back" href="/writing">
-        <span aria-hidden="true">←</span> All writing
+        <span aria-hidden="true">←</span> All notes
       </a>
 
       <article data-essay-article>
@@ -118,7 +118,7 @@ const blogPostingJsonLd = {
 
       {
         (olderPost || newerPost) && (
-          <nav class="essay-nav" aria-label="Adjacent essays">
+          <nav class="essay-nav" aria-label="Adjacent notes">
             {olderPost ? (
               <a class="essay-nav__link essay-nav__link--older" href={`/writing/${olderPost.slug}`}>
                 <span class="essay-nav__dir">← Older</span>

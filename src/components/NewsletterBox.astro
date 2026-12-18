@@ -13,14 +13,14 @@ const endpoint = (SITE.newsletterEndpoint || '').trim();
 const isComingSoon = !endpoint || endpoint.includes('your-form-id');
 
 const heading =
-  variant === 'elevated' ? 'Read new essays by email' : 'Enjoyed this essay?';
+  variant === 'elevated' ? 'Read new notes by email' : 'Enjoyed this note?';
 const copy = isComingSoon
   ? variant === 'elevated'
     ? 'Occasional notes on finance, technology, and the economics behind everyday stories. Email subscriptions are coming soon—in the meantime, follow along via RSS or LinkedIn.'
-    : 'Email subscriptions are coming soon. In the meantime, you can follow new essays via RSS or LinkedIn.'
+    : 'Email subscriptions are coming soon. In the meantime, you can follow new notes via RSS or LinkedIn.'
   : variant === 'elevated'
     ? 'Occasional notes on finance, technology, and the economics behind everyday stories. No noise, no weekly quota—unsubscribe anytime.'
-    : 'Get future essays delivered straight to your inbox. Infrequent, considered, and easy to unsubscribe.';
+    : 'Get future notes delivered straight to your inbox. Infrequent, considered, and easy to unsubscribe.';
 ---
 
 <section
