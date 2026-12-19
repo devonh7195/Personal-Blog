@@ -37,7 +37,7 @@ export const SITE: SiteConfig = {
   jobTitle: 'Senior Financial Analyst',
   linkedinUrl: 'https://www.linkedin.com/in/devon-hill-020746a8',
   siteUrl: 'https://devontypes.com',
-  newsletterEndpoint: 'https://formspree.io/f/your-form-id',
+  newsletterEndpoint: 'https://buttondown.com/api/emails/embed-subscribe/devonh7195',
   ogImage: '/og-default.png',
   locale: 'en_US',
 };

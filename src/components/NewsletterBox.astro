@@ -11,6 +11,7 @@ const inputId = `${id}-email`;
 const statusId = `${id}-status`;
 const endpoint = (SITE.newsletterEndpoint || '').trim();
 const isComingSoon = !endpoint || endpoint.includes('your-form-id');
+const isButtondown = /buttondown\.(com|email)\//i.test(endpoint);
 
 const heading =
   variant === 'elevated' ? 'Read new notes by email' : 'Enjoyed this note?';
@@ -36,27 +37,52 @@ const copy = isComingSoon
 
   {
     isComingSoon ? (
-      <div class="newsletter-form newsletter-form--coming-soon">
-        <label class="sr-only" for={inputId}>Email address (coming soon)</label>
+      <>
+        <div class="newsletter-form newsletter-form--coming-soon">
+          <label class="sr-only" for={inputId}>Email address (coming soon)</label>
+          <input
+            id={inputId}
+            class="newsletter-form__input"
+            type="email"
+            placeholder="Email signups coming soon"
+            disabled
+            aria-disabled="true"
+          />
+          <button type="button" class="newsletter-form__button" disabled>
+            Coming soon
+          </button>
+        </div>
+        <p class="newsletter-form__note">
+          Follow along now via <a href="/rss.xml">RSS</a> or{' '}
+          <a href={SITE.linkedinUrl} target="_blank" rel="noopener noreferrer">LinkedIn</a>.
+        </p>
+      </>
+    ) : isButtondown ? (
+      <form
+        class="newsletter-form embeddable-buttondown-form"
+        action={endpoint}
+        method="post"
+      >
+        <label class="sr-only" for={inputId}>Email address</label>
         <input
           id={inputId}
           class="newsletter-form__input"
           type="email"
-          placeholder="Email signups coming soon"
-          disabled
-          aria-disabled="true"
+          name="email"
+          autocomplete="email"
+          placeholder="you@example.com"
+          required
         />
-        <button type="button" class="newsletter-form__button" disabled>
-          Coming soon
-        </button>
-      </div>
+        <input type="hidden" value="1" name="embed" />
+        <button type="submit" class="newsletter-form__button">Subscribe</button>
+      </form>
     ) : (
       <>
         <form
           class="newsletter-form"
           action={endpoint}
-          method="POST"
-          data-newsletter-form
+          method="post"
+          data-newsletter-fetch-form
           data-endpoint={endpoint}
           novalidate
         >
@@ -67,7 +93,7 @@ const copy = isComingSoon
             type="email"
             name="email"
             autocomplete="email"
-            placeholder="you@company.com"
+            placeholder="you@example.com"
             required
           />
           <input
@@ -85,66 +111,61 @@ const copy = isComingSoon
       </>
     )
   }
-
-  {
-    isComingSoon && (
-      <p class="newsletter-form__note">
-        Follow along now via <a href="/rss.xml">RSS</a> or{' '}
-        <a href={SITE.linkedinUrl} target="_blank" rel="noopener noreferrer">LinkedIn</a>.
-      </p>
-    )
-  }
 </section>
 
-<script>
-  const forms = document.querySelectorAll<HTMLFormElement>('[data-newsletter-form]');
+{
+  !isComingSoon && !isButtondown && (
+    <script>
+      const forms = document.querySelectorAll<HTMLFormElement>('[data-newsletter-fetch-form]');
 
-  for (const form of forms) {
-    const input = form.querySelector<HTMLInputElement>('input[type="email"]');
-    const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
-    const status = form.parentElement?.querySelector<HTMLElement>('[data-newsletter-status]');
+      for (const form of forms) {
+        const input = form.querySelector<HTMLInputElement>('input[type="email"]');
+        const button = form.querySelector<HTMLButtonElement>('button[type="submit"]');
+        const status = form.parentElement?.querySelector<HTMLElement>('[data-newsletter-status]');
 
-    form.addEventListener('submit', async (event) => {
-      event.preventDefault();
-      if (!input || !button || !status) return;
+        form.addEventListener('submit', async (event) => {
+          event.preventDefault();
+          if (!input || !button || !status) return;
 
-      const email = input.value.trim();
-      if (!email || !input.checkValidity()) {
-        status.dataset.state = 'error';
-        status.textContent = 'Please enter a valid email address.';
-        input.focus();
-        return;
-      }
+          const email = input.value.trim();
+          if (!email || !input.checkValidity()) {
+            status.dataset.state = 'error';
+            status.textContent = 'Please enter a valid email address.';
+            input.focus();
+            return;
+          }
 
-      const endpoint = (form.dataset.endpoint || '').trim();
-      button.disabled = true;
-      const originalLabel = button.textContent || 'Subscribe';
-      button.textContent = 'Subscribing…';
-      status.textContent = '';
-      delete status.dataset.state;
+          const endpoint = (form.dataset.endpoint || '').trim();
+          button.disabled = true;
+          const originalLabel = button.textContent || 'Subscribe';
+          button.textContent = 'Subscribing…';
+          status.textContent = '';
+          delete status.dataset.state;
 
-      try {
-        const response = await fetch(endpoint, {
-          method: 'POST',
-          headers: { Accept: 'application/json' },
-          body: new FormData(form),
+          try {
+            const response = await fetch(endpoint, {
+              method: 'POST',
+              headers: { Accept: 'application/json' },
+              body: new FormData(form),
+            });
+
+            if (response.ok) {
+              form.reset();
+              status.dataset.state = 'success';
+              status.textContent = 'You are subscribed. Thank you for reading.';
+            } else {
+              status.dataset.state = 'error';
+              status.textContent = 'Something went wrong. Please try again in a moment.';
+            }
+          } catch {
+            status.dataset.state = 'error';
+            status.textContent = 'Could not reach the signup service. Please try again later.';
+          } finally {
+            button.disabled = false;
+            button.textContent = originalLabel;
+          }
         });
-
-        if (response.ok) {
-          form.reset();
-          status.dataset.state = 'success';
-          status.textContent = 'You are subscribed. Thank you for reading.';
-        } else {
-          status.dataset.state = 'error';
-          status.textContent = 'Something went wrong. Please try again in a moment.';
-        }
-      } catch {
-        status.dataset.state = 'error';
-        status.textContent = 'Could not reach the signup service. Please try again later.';
-      } finally {
-        button.disabled = false;
-        button.textContent = originalLabel;
       }
-    });
-  }
-</script>
+    </script>
+  )
+}
