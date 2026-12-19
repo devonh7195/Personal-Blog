@@ -623,8 +623,12 @@ a.post-tag:hover {
   color: var(--ink-body);
 }
 
-.prose > * + * {
-  margin-top: 1.35rem;
+.prose > :first-child {
+  margin-top: 0;
+}
+
+.prose > :last-child {
+  margin-bottom: 0;
 }
 
 .prose h2 {
@@ -642,7 +646,7 @@ a.post-tag:hover {
 }
 
 .prose p {
-  margin-block: 0;
+  margin: 0 0 1.4rem;
 }
 
 .prose strong {
