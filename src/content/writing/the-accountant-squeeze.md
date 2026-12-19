@@ -22,6 +22,6 @@ This leaves employers in the industry in a tricky position: if AI consumes the b
 
 My sister actually just finished her freshman year at Texas State University, where she’s considering majoring in accounting. Watching her contemplate this path makes me wonder what this talent-meets-automation squeeze really means for students currently in college.
 
-If career reliability isn’t guaranteed just by memorizing the rules anymore, how should they be preparing? Do they need to stop viewing themselves as future data processors and start training as systems managers who know how to audit and govern AI outputs from day one?
+If career reliability isn’t guaranteed just by memorizing the rules anymore—a shift that is also prompting a broader rethink of [traditional four-year degrees versus skilled trades](/writing/restoring-pride-in-the-skilled-trades)—students may need to stop viewing themselves as future data processors and start training as systems managers who know how to audit and govern AI outputs from day one.
 
-To my fellow CPAs, current partners, and professors: how are you seeing university programs or firm onboarding adapt to this? How do you build foundational intuition when the machine does the baseline work?
+The real test for university programs and accounting firms over the next few years won’t be how fast they adopt AI. It will be whether they figure out how to build foundational judgment when the machine handles the baseline work.

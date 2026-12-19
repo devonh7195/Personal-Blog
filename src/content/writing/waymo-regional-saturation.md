@@ -28,4 +28,4 @@ This approach means that millions are already living in a world where autonomous
 
 > The most disruptive technologies don’t always announce their arrival with national fanfare. They secure regional strongholds and achieve complete market penetration, building a substantial operational and data lead.
 
-It’s a gradual infiltration that feels like a sudden explosion once it reaches your block. Keep an eye on the cities where Waymo is operating today—that may be the future of urban mobility.
+It’s a gradual infiltration that feels like a sudden explosion once it reaches your block. Between Waymo’s city-by-city expansion and [Uber’s billion-dollar robotaxi bet on Rivian](/writing/ubers-bet-on-rivian-and-brand-gamble), keep an eye on the cities where autonomous fleets are operating today—that may be the future of urban mobility.

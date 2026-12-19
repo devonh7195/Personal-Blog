@@ -1,15 +1,28 @@
 ---
+import { SITE } from '../config/site';
+
 export interface Props {
   url: string;
   title: string;
+  discussionUrl?: string;
 }
 
-const { url, title } = Astro.props;
+const { url, title, discussionUrl = SITE.linkedinUrl } = Astro.props;
 const linkedinShareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
 ---
 
 <div class="share-bar" aria-label="Share this note">
-  <span class="share-bar__label">Found this useful? Share it with a colleague.</span>
+  <span class="share-bar__label">
+    Found this useful? Share it or{' '}
+    <a
+      class="share-bar__discussion"
+      href={discussionUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      continue the conversation on LinkedIn<span aria-hidden="true"> ↗</span>
+    </a>.
+  </span>
   <div class="share-bar__actions">
     <a
       id="share-linkedin-btn"

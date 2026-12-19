@@ -114,7 +114,7 @@ const blogPostingJsonLd = {
         </div>
       </article>
 
-      <ShareBar url={canonicalUrl} title={post.title} />
+      <ShareBar url={canonicalUrl} title={post.title} discussionUrl={post.sourceUrl ?? SITE.linkedinUrl} />
 
       {
         (olderPost || newerPost) && (

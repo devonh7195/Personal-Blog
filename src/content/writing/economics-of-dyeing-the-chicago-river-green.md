@@ -15,6 +15,6 @@ Beyond the tradition, the scale of the return on investment is notable. Estimate
 
 Living in Chicago, you see the impact everywhere: 400,000 people on the riverwalk, fully booked hotels, packed Metra trains, and restaurants across the city operating at peak capacity. The previous year brought record-breaking hotel revenue during this window, and the weekend is expected to drive upwards of $20 million into the local economy.
 
-From an operations standpoint, it is an interesting case study in **place-making**. The city takes a few hundred yards of a waterway and turns it into a global destination for the day. It shows that a well-executed tradition is one of the most effective ways to drive foot traffic and consistent tourism revenue year after year.
+From an operations standpoint, it is an interesting case study in **place-making**. The city takes a few hundred yards of a waterway and turns it into a global destination for the day. It shows that a well-executed tradition—much like [year-round, stadium-anchored neighborhoods](/writing/stadium-anchored-development-united-center)—is one of the most effective ways to drive foot traffic and consistent tourism revenue year after year.
 
 *Watch the dye crews in action: [Chicago River St. Patrick’s Day](https://youtube.com/shorts/nw5XZDjCfD8)*
