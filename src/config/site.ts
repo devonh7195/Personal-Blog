@@ -3,9 +3,13 @@ export interface SiteConfig {
   name: string;
   /** Short initials rendered in the monogram favicon and social preview. */
   monogram: string;
-  /** Primary site title used in page <title> tags and RSS feed. */
+  /** Primary site title used in header brand, subpage titles, and RSS feed. */
   siteTitle: string;
-  /** Two- to three-sentence editorial intro displayed on the homepage. */
+  /** Full homepage <title> and og:title value. */
+  homeTitle: string;
+  /** Editorial display headline rendered as the homepage hero <h1>. */
+  heroTitle: string;
+  /** Two- to three-sentence editorial intro displayed underneath the hero headline. */
   intro: string;
   /** Concise meta description for search engines and social cards. */
   description: string;
@@ -30,8 +34,10 @@ export const SITE: SiteConfig = {
   name: 'Devon Hill',
   monogram: 'DH',
   siteTitle: 'Devon Hill',
+  homeTitle: 'Devon Hill | Notes on Finance, Tech & Everyday Economics',
+  heroTitle: 'Notes on finance, technology, and the economics behind everyday stories.',
   intro:
-    'Notes on finance, technology, and the economics behind everyday stories. After a career spanning accounting, consulting, tech operations, compliance, and financial analysis, I write about where business strategy and incentives meet the real world. Occasional detours into careers, Chicago, and sports business.',
+    'With a career spanning accounting, consulting, tech operations, compliance, and financial analysis, I write about where business strategy and incentives meet the real world. Occasional detours into careers, Chicago, and sports business.',
   description:
     'Notes on finance, technology, and the economics behind everyday stories—plus careers, Chicago, and sports business—by Devon Hill.',
   jobTitle: 'Senior Financial Analyst',
