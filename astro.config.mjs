@@ -5,7 +5,7 @@ import { SITE } from './src/config/site.ts';
 
 export default defineConfig({
   site: SITE.siteUrl,
-  trailingSlash: 'ignore',
+  trailingSlash: 'never',
   integrations: [
     sitemap({
       filter: (page) => !page.endsWith('/404') && !page.endsWith('/404/'),

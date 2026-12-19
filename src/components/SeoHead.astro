@@ -28,11 +28,12 @@ const {
 } = Astro.props;
 
 const baseUrl = SITE.siteUrl.replace(/\/+$/, '');
-const pathname = canonicalPath ?? Astro.url.pathname;
-const canonicalUrl = new URL(pathname, `${baseUrl}/`).toString();
+const rawPath = canonicalPath ?? Astro.url.pathname;
+const normalizedPath = rawPath === '/' ? '/' : rawPath.replace(/\/+$/, '');
+const canonicalUrl = normalizedPath === '/' ? `${baseUrl}/` : `${baseUrl}${normalizedPath}`;
 const resolvedOgImage = ogImage.startsWith('http')
   ? ogImage
-  : new URL(ogImage, `${baseUrl}/`).toString();
+  : `${baseUrl}/${ogImage.replace(/^\/+/, '')}`;
 
 const structuredData = jsonLd
   ? JSON.stringify(

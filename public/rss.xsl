@@ -204,7 +204,7 @@
               giving your email address.
             </p>
             <div class="feed-bar">
-              <code class="feed-url" id="rss-feed-url"><xsl:value-of select="/rss/channel/link" />rss.xml</code>
+              <code class="feed-url" id="rss-feed-url"><xsl:value-of select="/rss/channel/link" /><xsl:if test="substring(/rss/channel/link, string-length(/rss/channel/link)) != '/'">/</xsl:if>rss.xml</code>
               <button type="button" class="copy-btn" id="copy-rss-btn">Copy feed URL</button>
             </div>
           </section>
