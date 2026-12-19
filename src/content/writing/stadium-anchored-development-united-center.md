@@ -17,7 +17,7 @@ At over 30 years old, the United Center has officially reached the "mid-life" st
 
 - **De-risking the Asset:** By converting asphalt into 365-day revenue—housing, retail, and green space—the owners are no longer solely dependent on the Bulls’ or Blackhawks’ win-loss records.
 - **The "Hedge":** If the United Center eventually becomes obsolete, the owners haven’t just sat on a decaying building; they’ve developed a high-value district that makes a "United Center 2.0" much easier to justify and finance down the road.
-- **Leverage:** An established, tax-generating neighborhood gives owners significantly more skin in the game when it comes time to discuss future infrastructure with the city.
+- **Leverage:** An established, tax-generating neighborhood gives owners significantly more skin in the game when it comes time to discuss future infrastructure with the city—especially in a [two-speed local economy](/writing/chicagos-two-speed-economy) looking for durable growth engines.
 
 The risk of the stadium needing a replacement in 10–15 years is real. But by building the neighborhood now, they are ensuring that the land remains the destination, regardless of which building sits at the center of it.
 

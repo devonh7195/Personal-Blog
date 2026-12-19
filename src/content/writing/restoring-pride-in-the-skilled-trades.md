@@ -15,7 +15,7 @@ Why now? Because an estimated 2.1 million skilled trades jobs could sit vacant b
 
 It’s an incredible initiative, but it also speaks to a larger opportunity: elevating how society views skilled trades and restoring pride in hands-on work.
 
-For years, standard four-year college degrees were framed as the primary path to success. As a result, technical and trade careers didn’t always get the spotlight they deserved, even though they offer strong earnings, high job security, and significantly less student debt.
+For years, standard four-year college degrees were framed as the primary path to success—even as traditionally reliable white-collar fields like accounting face [their own talent-and-AI squeeze](/writing/the-accountant-squeeze). As a result, technical and trade careers didn’t always get the spotlight they deserved, even though they offer strong earnings, high job security, and significantly less student debt.
 
 Changing that culture starts with exposure. By broadening access, training, and funding, we can help normalize these paths for millions of Americans, whether they’re high schoolers mapping out post-graduation options or adults seeking a mid-career transition.
 

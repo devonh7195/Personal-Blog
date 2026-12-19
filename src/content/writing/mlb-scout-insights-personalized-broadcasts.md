@@ -23,8 +23,8 @@ Right now, every fan receives the same insight. But since this is entirely softw
 
 In a fragmented media environment where every sport is competing for limited attention, hyper-personalization is a major competitive advantage. Moving away from a "one-size-fits-all" broadcast could be the key to keeping a diverse range of fans engaged over a 162-game season.
 
-It’s exciting to see how technology continues to ingrain itself in the sports world. What other ways could this technology enrich the fan experience?
+It’s exciting to see how technology continues to ingrain itself in the sports world—not as a gimmick, but by meeting different kinds of fans where they already are.
 
-*(Oh, and Go Cubs Go to any Chicago Cubs fans out there.)*
+*(Oh, and Go Cubs Go.)*
 
 *Further reading: [MLB Scout Insights announcement](https://lnkd.in/gkeB5Kk2)*

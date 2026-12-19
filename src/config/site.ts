@@ -41,7 +41,7 @@ export const SITE: SiteConfig = {
   description:
     'Notes on finance, technology, and the economics behind everyday stories—plus careers, Chicago, and sports business—by Devon Hill.',
   jobTitle: 'Senior Financial Analyst',
-  linkedinUrl: 'https://www.linkedin.com/in/devon-hill-020746a8',
+  linkedinUrl: 'https://www.linkedin.com/in/devonrhill',
   siteUrl: 'https://devontypes.com',
   newsletterEndpoint: 'https://buttondown.com/api/emails/embed-subscribe/devonh7195',
   ogImage: '/og-default.png',

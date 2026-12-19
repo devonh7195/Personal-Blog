@@ -15,6 +15,6 @@ The data shows a city moving at two different speeds. We have clear growth stori
 
 I love this city. It is tough to see the disparity, though it raises an important question: are these contractions a concern, or just the natural friction of an economy evolving into its next chapter?
 
-I’m hopeful we can push for the right changes to ensure we support that transition, so the metrics that matter most continue to—or start—trending in a positive direction.
+I’m hopeful we can push for the right changes—building on both [seasonal hospitality anchors](/writing/economics-of-dyeing-the-chicago-river-green) and long-term business investment—so the metrics that matter most continue to, or start, trending in a positive direction.
 
 *Source: [World Business Chicago Economic Dashboard (PDF)](https://worldbusinesschicago.com/app/uploads/2025/10/Dashbaord-V154.1.pdf)*
