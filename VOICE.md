@@ -21,6 +21,7 @@ This guide defines the tone, structure, and editorial rules for all future essay
 ## Word Choice & Formatting Rules
 
 - **Prefer plain everyday words.** Say "work" instead of "workflow," "use" instead of "utilize," and "help" instead of "enable." Cut throat-clearing intros and corporate filler.
+- **Prefer natural contractions.** Default to everyday contractions ("don't," "it's," "I'm," "what's") so prose sounds conversational and human, keeping words uncontracted only when you want extra emphasis.
 - **Use concrete specifics.** Prefer real dollar figures, timelines, cities, and examples over vague qualifiers like "significant impact" or "meaningful shift."
 - **Keep titles clear and direct.** State the core tension or subject plainly without clickbait.
 
