@@ -2,6 +2,7 @@
 title: "How I Built My Personal Website on an iPad With AI"
 description: "I don’t own a personal laptop, so I built devontypes.com on an iPad using AI coding agents. Here’s the stack I used and why it got me excited."
 pubDate: 2026-12-20
+updatedDate: 2026-12-21
 tags: ["Technology", "Careers"]
 draft: false
 ---
@@ -30,3 +31,9 @@ I still enjoy sharing quick thoughts on LinkedIn, but social feeds are built for
 Going forward, I want to use this space to unpack the business and economics behind stories that catch my eye, from tech shifts and career trends to what’s happening around Chicago and sports. I already brought over my past LinkedIn notes, and I have a few deeper pieces on deck.
 
 If you want new notes in your inbox, you can subscribe below or follow along via [RSS](/rss.xml).
+
+## Update (December 21, 2026)
+
+Funny timing: the day after I published this note, Google [launched the native Antigravity app](https://antigravity.google/blog/antigravity-mobile/) for iPhone, iPad, and Android. Having a dedicated mobile app would have cut out a lot of the browser tab-juggling I ran into while building the site on my iPad.
+
+I’ve already put it to work today: brainstorming new essay topics, reorganizing my publishing queue, and pushing this exact update live to the site from my phone.
