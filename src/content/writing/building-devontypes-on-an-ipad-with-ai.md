@@ -34,6 +34,6 @@ If you want new notes in your inbox, you can subscribe below or follow along via
 
 ## Update (December 21, 2026)
 
-Funny timing: literally the day after I published this note, Google [launched the native Antigravity app](https://antigravity.google/blog/antigravity-mobile/) for iPhone, iPad, and Android (and opened cloud remote agents up to free users). Having a dedicated mobile app cuts out a lot of the browser tab-juggling I ran into while building the site in Chrome on my iPad.
+Funny timing: the day after I published this note, Google [launched the native Antigravity app](https://antigravity.google/blog/antigravity-mobile/) for iPhone, iPad, and Android. Having a dedicated mobile app cuts out a lot of the browser tab-juggling I ran into while building the site on my iPad.
 
-I’ve already put it to work on my phone today: brainstorming new essay topics, reorganizing my publishing queue and adding outlines directly into my Google Doc, tightening up my LinkedIn bio, and workshopping replies to reader comments. Best of all, I’m pushing this exact update live to devontypes.com straight from my phone.
+I’ve already put it to work today: brainstorming new essay topics, reorganizing my publishing queue and adding outlines directly into my Google Doc, and pushing this exact update live to devontypes.com straight from my phone.
