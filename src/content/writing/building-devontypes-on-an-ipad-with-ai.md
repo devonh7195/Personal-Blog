@@ -34,6 +34,6 @@ If you want new notes in your inbox, you can subscribe below or follow along via
 
 ## Update (December 21, 2026)
 
-Funny timing: the day after I published this note, Google [launched the native Antigravity app](https://antigravity.google/blog/antigravity-mobile/) for iPhone, iPad, and Android. Having a dedicated mobile app would have cut out a lot of the browser tab-juggling I ran into while building the site on my iPad.
+Ironically, the day after I published this note, Google [launched the native Antigravity app](https://antigravity.google/blog/antigravity-mobile/) for iPhone, iPad, and Android. Having a dedicated mobile app would have cut out a lot of the browser tab-juggling I ran into while building the site on my iPad.
 
 I’ve already put it to work today: brainstorming new essay topics, reorganizing my publishing queue, and pushing this exact update live to the site from my phone.
