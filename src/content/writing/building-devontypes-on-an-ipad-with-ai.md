@@ -9,7 +9,7 @@ draft: false
 
 I originally planned to build a personal website while I was on [parental leave](/writing/why-employers-shouldnt-pull-back-on-paid-parental-leave), then quickly dropped that idea once my daughter arrived so I could spend that time with my family instead. Looking back, I’m really glad I waited. When I returned to work and stepped into a new role, I started using AI coding agents every day, and seeing what they could actually do made something click.
 
-You no longer need a software engineering background to build something real, fast, and genuinely yours on the internet. For people in finance, operations, strategy, or any other non-technical field, the bottleneck is no longer writing code from scratch: it’s knowing clearly what you want to build and having the judgment to review the output. Once I realized how low the barrier had gotten, I finally sat down on my own time to build a permanent home for my writing beyond LinkedIn. The result is this site, devontypes.com.
+You no longer need to know how to code to build something real, fast, and genuinely yours on the internet. For people in finance, operations, strategy, or any other non-technical field, the bottleneck is no longer building from scratch: it’s knowing clearly what you want to build and having the judgment to review the output. Once I realized how low the barrier had gotten, I finally sat down on my own time to build a permanent home for my writing beyond LinkedIn. The result is this site, devontypes.com.
 
 ## Building it on an iPad
 
