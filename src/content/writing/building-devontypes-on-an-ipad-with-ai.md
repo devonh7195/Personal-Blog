@@ -15,18 +15,18 @@ You no longer need to know how to code to build something real, fast, and genuin
 
 There was one fun catch: I don’t own a personal laptop right now, so I built the entire site on an iPad. Aside from about $12 a year for the custom domain, everything runs on free public tools:
 
-- **Google Antigravity** to plan, write, and refine the site code.
-- **GitHub** to store the files and track changes.
-- **Vercel** to host the site and auto-publish updates.
-- **Buttondown** to handle email subscriptions.
+- **[Google Antigravity](https://antigravity.google)** to plan, write, and refine the site code.
+- **[GitHub](https://github.com)** to store the files and track changes.
+- **[Vercel](https://vercel.com)** to host the site and auto-publish updates.
+- **[Buttondown](https://buttondown.com)** to handle email subscriptions.
 
-The bulk of the work was handled by Google Antigravity, though the exciting part isn’t tied to any single company. You can pull off the same project right now with peer tools like Claude Code, Cursor, OpenAI Codex, or browser-based builders like Replit.
+The bulk of the work was handled by Antigravity, but the same project could be done with peer tools like Claude Code, Cursor, OpenAI Codex, or browser-based builders like Replit.
 
 Honestly, it’s pretty wild how quickly this came together, even from a tablet. The cloud agent handled editing files, checking builds, and pushing updates to GitHub directly, while I just handled account setup for Vercel, Buttondown, and my domain. Doing the same thing on a laptop with a desktop app is even smoother, since you can run local previews side by side and bounce between tabs without fighting a tablet screen.
 
 ## What comes next
 
-I still enjoy sharing quick thoughts on LinkedIn, but social feeds are built for scrolling rather than lasting archives. I wanted a real home base where past notes stay easy to find and where I have room to stretch out into longer essays.
+I still enjoy sharing quick thoughts on LinkedIn, but social feeds are built for scrolling rather than lasting archives. I wanted a home base where past notes stay easy to find and where I have room to stretch out into longer essays.
 
 Going forward, I want to use this space to unpack the business and economics behind stories that catch my eye, from tech shifts and career trends to what’s happening around Chicago and sports. I already brought over my past LinkedIn notes, and I have a few deeper pieces on deck.
 
