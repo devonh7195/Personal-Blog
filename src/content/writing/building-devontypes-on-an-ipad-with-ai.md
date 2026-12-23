@@ -15,7 +15,7 @@ You no longer need to know how to code to build something real, fast, and genuin
 
 There was one fun catch: I don’t own a personal laptop right now, so I built the entire site on an iPad. Aside from about $12 a year for the custom domain, everything runs on free public tools:
 
-- **Google Antigravity** (in Chrome) to plan, write, and refine the site code.
+- **Google Antigravity** to plan, write, and refine the site code.
 - **GitHub** to store the files and track changes.
 - **Vercel** to host the site and auto-publish updates.
 - **Buttondown** to handle email subscriptions.
