@@ -13,7 +13,7 @@ I majored in accounting, got my CPA, and spent my early career in public account
 
 A few years ago, I was catching up with a partner at my old firm who told me they were facing a massive CPA shortage. Not enough students were majoring in accounting, and the talent pipeline was shrinking.
 
-Fast forward to today, and we are seeing an interesting, contradictory squeeze:
+Fast forward to today, and we’re seeing an interesting, contradictory squeeze:
 
 - **The Structural Shortage:** The talent deficit never went away. The profession is still facing a massive wave of retirements and a smaller pool of graduates.
 - **The AI Squeeze:** At the exact same time, Generative and Agentic AI are rapidly automating the foundational "grunt work" (reconciliations, data entry, routine tax prep) that historically defined the first two years of a staff accountant’s career.
@@ -22,6 +22,6 @@ This leaves employers in the industry in a tricky position: if AI consumes the b
 
 My sister actually just finished her freshman year at Texas State University, where she’s considering majoring in accounting. Watching her contemplate this path makes me wonder what this talent-meets-automation squeeze really means for students currently in college.
 
-If career reliability isn’t guaranteed just by memorizing the rules anymore—a shift that is also prompting a broader rethink of [traditional four-year degrees versus skilled trades](/writing/restoring-pride-in-the-skilled-trades)—students may need to stop viewing themselves as future data processors and start training as systems managers who know how to audit and govern AI outputs from day one.
+If career reliability isn’t guaranteed just by memorizing the rules anymore (a shift that’s also prompting a broader rethink of [traditional four-year degrees versus skilled trades](/writing/restoring-pride-in-the-skilled-trades)), students may need to stop viewing themselves as future data processors and start training as systems managers who know how to audit and govern AI outputs from day one.
 
-The real test for university programs and accounting firms over the next few years won’t be how fast they adopt AI. It will be whether they figure out how to build foundational judgment when the machine handles the baseline work.
+The real test for university programs and accounting firms over the next few years won’t be how fast they adopt AI. It’ll be whether they figure out how to build foundational judgment when the machine handles the baseline work.

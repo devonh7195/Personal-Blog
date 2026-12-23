@@ -1,5 +1,5 @@
 ---
-title: "Uber’s $1.25 Billion Bet on Rivian—and Rivian’s Brand Gamble"
+title: "Uber’s $1.25 Billion Bet on Rivian, and Rivian’s Brand Gamble"
 description: "What a 10,000-vehicle robotaxi partnership means for Normal, Illinois, Uber’s autonomy hedge, and Rivian’s luxury identity."
 pubDate: 2026-03-20
 tags:
@@ -17,4 +17,4 @@ Of course, the stakes are high. Rivian has to hit specific self-driving mileston
 
 But the most interesting part to me is the **brand gamble**. Rivian has worked hard to establish itself as an aspirational, "outdoorsy" luxury brand. If the R2 becomes a high-volume workhorse for Uber’s taxi fleet, does it lose that sense of exclusivity? Rivian is essentially betting that being a cornerstone of the future of transportation is more important than remaining a niche luxury badge.
 
-It’s a bold shift that shows Uber is moving well beyond being just a software platform, while Rivian is evolving from a boutique automaker into a cornerstone of global transit.
+It’s a bold shift that shows Uber is moving well beyond being just a software platform, while Rivian is evolving from a boutique automaker into a core part of global transit.

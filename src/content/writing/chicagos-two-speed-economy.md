@@ -9,12 +9,8 @@ draft: false
 sourceUrl: "https://www.linkedin.com/feed/update/urn%3Ali%3Ashare%3A7404701692954365952"
 ---
 
-I recently reviewed the December 2025 economic dashboard from World Business Chicago.
+I recently reviewed the December 2025 economic dashboard from World Business Chicago, and the data shows a city moving at two different speeds. We have clear growth stories in sectors like food manufacturing, finance, and life sciences, while general manufacturing and the local Business Barometer are facing a real contraction.
 
-The data shows a city moving at two different speeds. We have clear growth stories in sectors like food manufacturing, finance, and life sciences. However, the numbers also show that general manufacturing and the local Business Barometer are facing a real contraction.
-
-I love this city. It is tough to see the disparity, though it raises an important question: are these contractions a concern, or just the natural friction of an economy evolving into its next chapter?
-
-I’m hopeful we can push for the right changes—building on both [seasonal hospitality anchors](/writing/economics-of-dyeing-the-chicago-river-green) and long-term business investment—so the metrics that matter most continue to, or start, trending in a positive direction.
+I love this city, so it’s tough to see that disparity, though it raises an important question: are these contractions a warning sign, or just the natural friction of an economy evolving into its next chapter? I’m hopeful we can push for the right changes, building on both [seasonal hospitality anchors](/writing/economics-of-dyeing-the-chicago-river-green) and long-term business investment, so the metrics that matter most continue to, or start, trending in a positive direction.
 
 *Source: [World Business Chicago Economic Dashboard (PDF)](https://worldbusinesschicago.com/app/uploads/2025/10/Dashbaord-V154.1.pdf)*
