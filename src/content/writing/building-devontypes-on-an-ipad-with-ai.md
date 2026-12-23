@@ -20,7 +20,7 @@ There was one fun catch: I don’t own a personal laptop right now, so I built t
 - **Vercel** to host the site and auto-publish updates.
 - **Buttondown** to handle email subscriptions.
 
-I used Google Antigravity, though the exciting part isn’t tied to any single company. You can pull off the same project right now with peer tools like Claude Code, Cursor, OpenAI Codex, or browser-based builders like Replit.
+The bulk of the work was handled by Google Antigravity, though the exciting part isn’t tied to any single company. You can pull off the same project right now with peer tools like Claude Code, Cursor, OpenAI Codex, or browser-based builders like Replit.
 
 Honestly, it’s pretty wild how quickly this came together, even from a tablet. The cloud agent handled editing files, checking builds, and pushing updates to GitHub directly, while I just handled account setup for Vercel, Buttondown, and my domain. Doing the same thing on a laptop with a desktop app is even smoother, since you can run local previews side by side and bounce between tabs without fighting a tablet screen.
 
