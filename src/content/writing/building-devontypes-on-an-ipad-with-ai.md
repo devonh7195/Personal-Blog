@@ -20,7 +20,7 @@ There was one fun catch: I don’t own a personal laptop right now, so I built t
 - **[Vercel](https://vercel.com)** to host the site and auto-publish updates.
 - **[Buttondown](https://buttondown.com)** to handle email subscriptions.
 
-The bulk of the work was handled by Antigravity, but the same project could be done with peer tools like Claude Code, Cursor, OpenAI Codex, or browser-based builders like Replit.
+Antigravity did most of the heavy lifting here, but you could easily build the same thing with peer tools like Claude Code, Cursor, or OpenAI Codex.
 
 Honestly, it’s pretty wild how quickly this came together, even from a tablet. The cloud agent handled editing files, checking builds, and pushing updates to GitHub directly, while I just handled account setup for Vercel, Buttondown, and my domain. Doing the same thing on a laptop with a desktop app is even smoother, since you can run local previews side by side and bounce between tabs without fighting a tablet screen.
 
