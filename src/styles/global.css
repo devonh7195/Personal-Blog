@@ -615,6 +615,26 @@ a.post-tag:hover {
   font-weight: 400;
 }
 
+.essay-header__origin {
+  margin: 0.9rem 0 0;
+  font-size: 0.875rem;
+  font-style: italic;
+  color: var(--ink-muted);
+}
+
+.essay-header__origin a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--border-strong);
+  text-underline-offset: 0.18em;
+  transition: color var(--transition-fast), text-decoration-color var(--transition-fast);
+}
+
+.essay-header__origin a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+
 /* Editorial Markdown Prose */
 .prose {
   font-family: var(--font-sans);

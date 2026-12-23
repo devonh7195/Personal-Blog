@@ -107,6 +107,17 @@ const blogPostingJsonLd = {
 
           <h1 class="essay-header__title">{post.title}</h1>
           <p class="essay-header__deck">{post.description}</p>
+          {
+            post.sourceUrl && (
+              <p class="essay-header__origin">
+                Originally posted as a short note on{' '}
+                <a href={post.sourceUrl} target="_blank" rel="noopener noreferrer">
+                  LinkedIn
+                </a>
+                .
+              </p>
+            )
+          }
         </header>
 
         <div class="prose">
