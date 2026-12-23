@@ -13,7 +13,7 @@ You no longer need to know how to code to build something real, fast, and genuin
 
 ## Building it on an iPad
 
-There was one fun catch: I don’t own a personal laptop right now, so I built the entire site on an iPad. Aside from about $12 a year for the custom domain, the whole stack runs on free public tools:
+There was one fun catch: I don’t own a personal laptop right now, so I built the entire site on an iPad. Aside from about $12 a year for the custom domain, everything runs on free public tools:
 
 - **Google Antigravity** (in Chrome) to plan, write, and refine the site code.
 - **GitHub** to store the files and track changes.
