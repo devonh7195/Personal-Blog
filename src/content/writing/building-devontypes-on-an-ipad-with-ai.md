@@ -17,7 +17,7 @@ There was one fun catch: I don’t own a personal laptop right now, so I built t
 
 - **Google Antigravity** (in Chrome) to plan, write, and refine the site code.
 - **GitHub** to store the files and track changes.
-- **Vercel** to host the site and auto-publish updates in about 30 seconds.
+- **Vercel** to host the site and auto-publish updates.
 - **Buttondown** to handle email subscriptions.
 
 I used Google Antigravity, though the exciting part isn’t tied to any single company. You can pull off the same project right now with peer tools like Claude Code, Cursor, OpenAI Codex, or browser-based builders like Replit.
