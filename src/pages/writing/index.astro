@@ -37,9 +37,6 @@ const groupedYears = groupPostsByYear(posts);
                 <h2 id={`year-${year}`} class="year-group__heading">
                   {year}
                 </h2>
-                <span class="year-group__count" data-year-count>
-                  {yearPosts.length} {yearPosts.length === 1 ? 'note' : 'notes'}
-                </span>
               </div>
               <ol class="post-list">
                 {yearPosts.map((post) => (
