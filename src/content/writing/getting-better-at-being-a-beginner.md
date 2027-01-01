@@ -8,7 +8,7 @@ draft: false
 
 The first time I left a company, the transition felt intimidating. After two years at PwC, leaving my first job out of college meant telling teammates I was moving on and starting over in a new role at Google. It brought a mix of guilt, anxiety, and the nagging feeling that I was in over my head.
 
-Fast forward roughly six years. I had gained seniority, overseen multiple compliance towers, and built a much better understanding of how corporate America works. When I recently stepped into a new role in a different department, I figured the transition would feel easier, especially since I wasn’t leaving the company.
+Fast forward roughly six years. I had gained seniority, overseen multiple programs, and built a much better understanding of how corporate America works. When I recently stepped into a new role in a different department, I figured the transition would feel easier, especially since I wasn’t leaving the company.
 
 Instead, the feelings were almost identical. Telling my old team I was leaving carried the same weird guilt, and walking into a new group of faces felt like the first day of high school all over again. Even small things felt bittersweet, like deleting browser bookmarks I’d clicked every morning for six years (though clearing out my old to-do lists was admittedly pretty satisfying).
 
@@ -18,7 +18,7 @@ Part of what made an internal move surprisingly nerve-wracking was the narrative
 
 Seniority doesn’t cure the nerves of starting over because experience changes what you know, not what you’re giving up. Whenever you move into a new role, you walk away from earned credibility and familiar routines to start back near zero. That’s uncomfortable no matter how many years of experience you have.
 
-What *did* change six years later is that I knew how to be better at being a beginner. A few habits made the ramp feel completely different this time:
+For me, what *did* change six years later is that I knew how to be better at being a beginner. A few habits made the ramp feel completely different this time:
 
 - **Knowing the awkward phase is temporary.** Earlier in my career, not knowing the acronyms or the context behind certain decisions felt like a personal flaw. This time, I had more perspective. I reminded myself that if I’d learned a new job from scratch before, I could do it again, and if I’d built a network before, I could build a new one too. Letting go of the pressure to know everything right away freed me up to focus on what I could control and trust that the dots would eventually start to connect.
 - **Focusing on bigger problems over micro-tasks.** In my first few roles, I felt tempted to chase quick wins just to feel productive and prove I was adding value. Of course, quick wins do matter because they help build early momentum. With more experience, though, I found it much easier to step back first, understand what leadership and my business partners actually cared about, and avoid getting buried in low-impact weeds just to check boxes.
