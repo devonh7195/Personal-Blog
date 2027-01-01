@@ -18,7 +18,7 @@ Part of what made an internal move surprisingly nerve-wracking was the narrative
 
 Seniority doesn’t cure the nerves of starting over because experience changes what you know, not what you’re giving up. Whenever you move into a new role, you walk away from earned credibility and familiar routines to start back near zero. That’s uncomfortable no matter how many years of experience you have.
 
-For me, what *did* change six years later is that I knew how to be better at being a beginner. A few habits made the ramp feel completely different this time:
+For me, what *did* change six years later is that I knew how to be better at being a beginner. A few habits made the transition feel completely different this time:
 
 - **Knowing the awkward phase is temporary.** Earlier in my career, not knowing the acronyms or the context behind certain decisions felt like a personal flaw. This time, I had more perspective. I reminded myself that if I’d learned a new job from scratch before, I could do it again, and if I’d built a network before, I could build a new one too. Letting go of the pressure to know everything right away freed me up to focus on what I could control and trust that the dots would eventually start to connect.
 - **Focusing on bigger problems over micro-tasks.** In my first few roles, I felt tempted to chase quick wins just to feel productive and prove I was adding value. Of course, quick wins do matter because they help build momentum. With more experience, though, I found it much easier to step back, understand what leadership and my business partners actually cared about, and avoid getting buried in the weeds just to check boxes.
