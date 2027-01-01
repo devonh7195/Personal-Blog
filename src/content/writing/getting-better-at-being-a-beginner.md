@@ -6,7 +6,7 @@ tags: ["Careers", "Technology"]
 draft: false
 ---
 
-The first time I left a company, the transition felt intimidating. After two years at PwC, leaving my first job out of college meant telling teammates I was moving on and starting over as a compliance analyst at Google. It brought a mix of guilt, anxiety, and the nagging feeling that I was in over my head.
+The first time I left a company, the transition felt intimidating. After two years at PwC, leaving my first job out of college meant telling teammates I was moving on and starting over in a new role at Google. It brought a mix of guilt, anxiety, and the nagging feeling that I was in over my head.
 
 Fast forward roughly six years. I had gained seniority, overseen multiple compliance towers, and built a much better understanding of how corporate America works. When I recently stepped into a new role in a different department, I figured the transition would feel easier, especially since I wasn’t leaving the company.
 
@@ -16,7 +16,7 @@ Part of what made an internal move surprisingly nerve-wracking was the narrative
 
 ## What actually changes the second time around
 
-Seniority doesn’t cure the nerves of starting over because experience changes what you know, not what you’re giving up. Whenever you move into a completely new function, you walk away from earned credibility and familiar routines to start back near zero. That’s uncomfortable no matter how many years of experience you have.
+Seniority doesn’t cure the nerves of starting over because experience changes what you know, not what you’re giving up. Whenever you move into a new role, you walk away from earned credibility and familiar routines to start back near zero. That’s uncomfortable no matter how many years of experience you have.
 
 What *did* change six years later is that I knew how to be better at being a beginner. A few habits made the ramp feel completely different this time:
 
@@ -25,7 +25,7 @@ What *did* change six years later is that I knew how to be better at being a beg
 - **Prioritizing rapport early.** This time around, I also knew technical answers only go so far without real trust behind them. Investing time upfront to build [trust with business partners](/writing/the-trust-equation-cross-functional-work), learn their priorities, and show my dedication to our shared success pays off much faster than trying to master every detail of the business in week one. Moving internally also reminded me that you never truly start from zero on relationships: the network I built in my old role still came in handy, whether it was a former teammate introducing me to someone new or honest advice from people who already knew the other side of the business.
 - **Taking advantage of the grace period.** Because my new manager and skip-level manager knew upfront that I was stepping into unfamiliar territory, I didn’t feel pressure to pretend I already knew what I was doing. That took a huge weight off the first couple of months. Instead of trying to hide what I didn’t know, I felt comfortable asking honest questions, which helped me onboard much faster.
 
-## The advantage of starting at zero
+## The advantage of a fresh start
 
 Being a beginner again is humbling, but it also comes with an unexpected upside: I wasn’t carrying six years of muscle memory locking me into the old way of doing things. After years in the same seat, it’s hard to break routines that already run well enough on autopilot.
 
