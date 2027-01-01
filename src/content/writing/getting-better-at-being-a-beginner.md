@@ -6,7 +6,7 @@ tags: ["Careers", "Technology"]
 draft: false
 ---
 
-The first time I left a company, the transition felt intense. After two years at PwC, leaving my first job out of college meant telling teammates I was moving on and starting over as a compliance analyst at Google. It brought a mix of guilt, intimidation, and the nagging feeling that I was in over my head.
+The first time I left a company, the transition felt intimidating. After two years at PwC, leaving my first job out of college meant telling teammates I was moving on and starting over as a compliance analyst at Google. It brought a mix of guilt, intimidation, and the nagging feeling that I was in over my head.
 
 Fast forward roughly six years. I had gained seniority, overseen multiple compliance towers, and built a much better understanding of how corporate America works. When I recently stepped into a new role in a different department, I figured the transition would feel easier, especially since I wasn’t leaving the company.
 
