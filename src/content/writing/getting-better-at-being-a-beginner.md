@@ -1,7 +1,7 @@
 ---
 title: "Getting Better at Being a Beginner"
 description: "Six years of experience didn’t eliminate the guilt, nerves, or imposter syndrome of switching jobs. It just changed how I approach starting from scratch."
-pubDate: 2027-01-04
+pubDate: 2027-01-02
 tags: ["Careers", "Technology"]
 draft: false
 ---
