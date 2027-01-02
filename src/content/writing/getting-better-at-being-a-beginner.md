@@ -12,7 +12,7 @@ Fast forward roughly six years. I had gained seniority, overseen multiple progra
 
 Instead, the feelings were almost identical. Telling my old team I was leaving carried the same weird guilt, and walking into a new group of faces felt like the first day of high school all over again. Even small things felt bittersweet, like deleting browser bookmarks I’d clicked every morning for six years (though clearing out my old to-do lists was admittedly pretty satisfying).
 
-Part of what made an internal move surprisingly nerve-wracking was the narrative I built up in my head about leaving. I was convinced that stepping away would hurt the team and that people wouldn’t look at me the same way once I left. In reality, it was the exact opposite: when I told my teammates and management I was making the switch, they were genuinely supportive and just wanted me to do what was best for my career.
+Part of what made an internal move nerve-wracking was the narrative I built up in my head about leaving. I was convinced that stepping away would hurt the team and that people wouldn’t look at me the same way once I left. In reality, it was the exact opposite: when I told my teammates and management I was making the switch, they were genuinely supportive and just wanted me to do what was best for my career.
 
 ## What actually changes the second time around
 
